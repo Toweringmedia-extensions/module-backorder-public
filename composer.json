@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-backorder",
+  "description": "Automated back-in-stock email &amp; SMS notifications for Magento 2. Shoppers subscribe from the product page; when stock returns the extension delivers alerts automatically. Hyv\u00e4 &amp; Luma compatible.",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/magento-2-back-in-stock-notifications-extension",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/magento-2-back-in-stock-notifications-extension",
+    "source": "https://github.com/Toweringmedia-extensions/module-backorder"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
